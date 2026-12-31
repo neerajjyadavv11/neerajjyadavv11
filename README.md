@@ -8,14 +8,20 @@
 
 <br/>
 
-[LinkedIn](https://www.linkedin.com/in/neeraj-yadav-a53a84458/) &nbsp;·&nbsp;
-[neerajjyadavv11@gmail.com](mailto:neerajjyadavv11@gmail.com) &nbsp;·&nbsp;
-+91 84460 64681 &nbsp;·&nbsp;
-[Repositories](https://github.com/neerajjyadavv11?tab=repositories) &nbsp;·&nbsp;
-[Lombard Live](https://money-book-iups.onrender.com/) &nbsp;·&nbsp;
-[IPL Auction Live](https://ipl-frem.onrender.com/) &nbsp;·&nbsp;
-[LearnKaro Live](https://neerajjyadavv11.github.io/learnkaro-platform/) &nbsp;·&nbsp;
-[MediLink Live](https://neerajjyadavv11.github.io/medilink-hospital-ui/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Neeraj_Yadav-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/neeraj-yadav-a53a84458/)
+[![Email](https://img.shields.io/badge/neerajjyadavv11%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:neerajjyadavv11@gmail.com)
+[![Phone](https://img.shields.io/badge/%2B91_84460_64681-1B1D24?style=for-the-badge&logo=whatsapp&logoColor=25D366)](#contact)
+[![All 11 Repos](https://img.shields.io/badge/All_Repositories-11-F2C811?style=for-the-badge&logo=github&logoColor=111217)](https://github.com/neerajjyadavv11?tab=repositories)
+
+[![Lombard Live](https://img.shields.io/badge/Lombard_Ledger-Live-01B8AA?style=flat-square)](https://money-book-iups.onrender.com/)
+[![IPL Auction Live](https://img.shields.io/badge/IPL_Auction-Live-01B8AA?style=flat-square)](https://ipl-frem.onrender.com/)
+[![LearnKaro Live](https://img.shields.io/badge/LearnKaro-Live-38BDF8?style=flat-square)](https://neerajjyadavv11.github.io/learnkaro-platform/)
+[![MediLink Live](https://img.shields.io/badge/MediLink_UI-Live-38BDF8?style=flat-square)](https://neerajjyadavv11.github.io/medilink-hospital-ui/)
+[![Aradhya Surgical](https://img.shields.io/badge/Aradhya_Surgical-Live-38BDF8?style=flat-square)](https://neerajjyadavv11.github.io/aradhya-surgical/)
+[![Ritika Properties](https://img.shields.io/badge/Ritika_Properties-Live-F2C811?style=flat-square)](https://neerajjyadavv11.github.io/ritika-properties/)
+[![She Can Foundation](https://img.shields.io/badge/She_Can_Foundation-Live-FD625E?style=flat-square)](https://neerajjyadavv11.github.io/she-can-foundation/)
+[![CosmoTrips](https://img.shields.io/badge/CosmoTrips-Live-38BDF8?style=flat-square)](https://neerajjyadavv11.github.io/cosmotrips-space/)
+[![Arcade Hub](https://img.shields.io/badge/Arcade_Game_Hub-Live-01B8AA?style=flat-square)](https://neerajjyadavv11.github.io/arcade-game-hub/)
 
 </div>
 
