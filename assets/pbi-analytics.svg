@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Power BI Style Portfolio Footprint and Language Distribution">
+  <rect x="1" y="1" width="1198" height="438" rx="14" fill="#111217" stroke="#2C303C" stroke-width="2"/>
+
+  <!-- Left Visual: Ranked Codebase Volume by Project -->
+  <rect x="20" y="20" width="714" height="400" rx="10" fill="#1B1D24" stroke="#2C303C" stroke-width="1.5"/>
+  <text x="42" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#F9FAFB">CODEBASE FOOTPRINT BY PROJECT (KB)</text>
+  <text x="708" y="52" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#F2C811" text-anchor="end">TOP 7 ACTIVE REPOS</text>
+
+  <rect x="42" y="70" width="12" height="12" rx="2" fill="#F2C811"/>
+  <text x="60" y="81" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#9CA3AF">Flagship Full-Stack</text>
+  <rect x="196" y="70" width="12" height="12" rx="2" fill="#01B8AA"/>
+  <text x="214" y="81" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#9CA3AF">Web Platform</text>
+  <rect x="318" y="70" width="12" height="12" rx="2" fill="#38BDF8"/>
+  <text x="336" y="81" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#9CA3AF">Interactive / Business Portal</text>
+
+  <line x1="42" y1="96" x2="708" y2="96" stroke="#252834" stroke-width="1.5"/>
+  <text x="42" y="126" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#E5E7EB">lombard-ledger</text> <rect x="228" y="113" width="292" height="16" rx="4" fill="#12141A"/> <rect x="228" y="113" width="292.0" height="16" rx="4" fill="#F2C811"/> <text x="708" y="126" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#9CA3AF" text-anchor="end">394 KB · TypeScript</text> <text x="42" y="170" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#E5E7EB">ipl-player-auction</text> <rect x="228" y="157" width="292" height="16" rx="4" fill="#12141A"/> <rect x="228" y="157" width="224.8" height="16" rx="4" fill="#01B8AA"/> <text x="708" y="170" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#9CA3AF" text-anchor="end">303 KB · TypeScript</text> <text x="42" y="214" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#E5E7EB">medilink-hospital-ui</text> <rect x="228" y="201" width="292" height="16" rx="4" fill="#12141A"/> <rect x="228" y="201" width="135.6" height="16" rx="4" fill="#01B8AA"/> <text x="708" y="214" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#9CA3AF" text-anchor="end">183 KB · JavaScript</text> <text x="42" y="258" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#E5E7EB">neeraj-fitness-studio</text> <rect x="228" y="245" width="292" height="16" rx="4" fill="#12141A"/> <rect x="228" y="245" width="119.9" height="16" rx="4" fill="#01B8AA"/> <text x="708" y="258" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#9CA3AF" text-anchor="end">162 KB · TypeScript</text> <text x="42" y="302" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#E5E7EB">learnkaro-platform</text> <rect x="228" y="289" width="292" height="16" rx="4" fill="#12141A"/> <rect x="228" y="289" width="112.5" height="16" rx="4" fill="#38BDF8"/> <text x="708" y="302" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#9CA3AF" text-anchor="end">152 KB · HTML</text> <text x="42" y="346" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#E5E7EB">aradhya-surgical</text> <rect x="228" y="333" width="292" height="16" rx="4" fill="#12141A"/> <rect x="228" y="333" width="84.1" height="16" rx="4" fill="#38BDF8"/> <text x="708" y="346" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#9CA3AF" text-anchor="end">113 KB · HTML</text> <text x="42" y="390" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#E5E7EB">she-can-foundation</text> <rect x="228" y="377" width="292" height="16" rx="4" fill="#12141A"/> <rect x="228" y="377" width="59.1" height="16" rx="4" fill="#38BDF8"/> <text x="708" y="390" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#9CA3AF" text-anchor="end">80 KB · CSS</text>
+
+  <!-- Right Visual: Language Distribution + Portfolio Breakdown -->
+  <rect x="750" y="20" width="430" height="400" rx="10" fill="#1B1D24" stroke="#2C303C" stroke-width="1.5"/>
+  <text x="774" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#F9FAFB">CODE BY LANGUAGE</text>
+  <text x="1154" y="52" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#01B8AA" text-anchor="end">1.53 MB</text>
+  <text x="774" y="74" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#9CA3AF">Measured across 10 project repositories</text>
+
+  <text x="774" y="112" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#F3F4F6">TypeScript</text> <text x="1154" y="112" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#9CA3AF" text-anchor="end">33.1%  &#183;  518 KB</text> <rect x="774" y="120" width="380" height="12" rx="4" fill="#12141A"/> <rect x="774" y="120" width="125.6" height="12" rx="4" fill="#01B8AA"/> <text x="774" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#F3F4F6">JavaScript</text> <text x="1154" y="158" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#9CA3AF" text-anchor="end">28.3%  &#183;  443 KB</text> <rect x="774" y="166" width="380" height="12" rx="4" fill="#12141A"/> <rect x="774" y="166" width="107.5" height="12" rx="4" fill="#F2C811"/> <text x="774" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#F3F4F6">HTML</text> <text x="1154" y="204" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#9CA3AF" text-anchor="end">22.6%  &#183;  355 KB</text> <rect x="774" y="212" width="380" height="12" rx="4" fill="#12141A"/> <rect x="774" y="212" width="86.0" height="12" rx="4" fill="#38BDF8"/> <text x="774" y="250" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#F3F4F6">CSS</text> <text x="1154" y="250" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#9CA3AF" text-anchor="end">16.0%  &#183;  251 KB</text> <rect x="774" y="258" width="380" height="12" rx="4" fill="#12141A"/> <rect x="774" y="258" width="60.7" height="12" rx="4" fill="#FD625E"/>
+
+  <line x1="774" y1="292" x2="1154" y2="292" stroke="#262934" stroke-width="1.5"/>
+  <text x="774" y="316" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#9CA3AF">PORTFOLIO ARCHITECTURE</text>
+
+  <rect x="774" y="328" width="184" height="36" rx="6" fill="#13151B" stroke="#262934" stroke-width="1"/>
+  <circle cx="790" cy="346" r="4" fill="#01B8AA"/>
+  <text x="802" y="351" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#E5E7EB">4 Full-Stack Systems</text>
+
+  <rect x="970" y="328" width="184" height="36" rx="6" fill="#13151B" stroke="#262934" stroke-width="1"/>
+  <circle cx="986" cy="346" r="4" fill="#38BDF8"/>
+  <text x="998" y="351" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#E5E7EB">React &amp; Next.js UIs</text>
+
+  <rect x="774" y="372" width="184" height="36" rx="6" fill="#13151B" stroke="#262934" stroke-width="1"/>
+  <circle cx="790" cy="390" r="4" fill="#F2C811"/>
+  <text x="802" y="395" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#E5E7EB">3 Business Portals</text>
+
+  <rect x="970" y="372" width="184" height="36" rx="6" fill="#13151B" stroke="#262934" stroke-width="1"/>
+  <circle cx="986" cy="390" r="4" fill="#FD625E"/>
+  <text x="998" y="395" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#E5E7EB">Canvas &amp; Power BI</text>
+</svg>
